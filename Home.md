@@ -1,5 +1,6 @@
 Welcome to the WAN-Tracker wiki!
 
-Currently the only actively developed branch is the Linux branch as I only run this program on a Linux server. Feel free to grab a copy of the Windows version and modify it to fit your needs. I  initially developed it to be cross platform, but never tested it on Windows. The Linux branch version works on both OSX and Linux systems with python 3 installed.
+The windows branch has been removed as most windows server users will not have a need for this software. 
+The Linux branch has been dived into stable and dev, stable being the new main. WAN-Tracker has been developed in a way that it should work on both OSX and Linux, but has only been tested on Linux. This software comes with absolutely no warranty.
 
 Enjoy! 
